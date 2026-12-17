@@ -1,6 +1,6 @@
 {
   "name": "caelo-quick-fix",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Preview a local repair plan, apply approved changes with a matching Caelo grant, verify the result and undo the last repair.",
   "mcpServers": {
     "caelo-quick-fix": {
