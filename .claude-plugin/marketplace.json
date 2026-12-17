@@ -1,0 +1,17 @@
+{
+  "name": "caelo-quick-fix",
+  "owner": {
+    "name": "Irth Labs",
+    "url": "https://www.irthlabs.com",
+    "email": "arthi@caelo.sh"
+  },
+  "description": "Preview a local repair plan, apply approved changes with a matching Caelo grant, verify the result and undo the last repair.",
+  "plugins": [
+    {
+      "name": "caelo-quick-fix",
+      "source": "./",
+      "description": "Preview a local repair plan, apply approved changes with a matching Caelo grant, verify the result and undo the last repair.",
+      "category": "security"
+    }
+  ]
+}

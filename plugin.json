@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "caelo-quick-fix",
+  "version": "1.0.0",
+  "description": "Preview a local repair plan, apply approved changes with a matching Caelo grant, verify the result and undo the last repair.",
+  "author": {
+    "name": "Irth Labs",
+    "url": "https://www.irthlabs.com",
+    "email": "arthi@caelo.sh"
+  },
+  "homepage": "https://caelo.sh",
+  "repository": "https://github.com/arthi-arumugam-git/caelo-quick-fix",
+  "license": "MIT",
+  "keywords": [
+    "developer-tools",
+    "security",
+    "caelo",
+    "quick-fix"
+  ],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Caelo Quick Fix",
+        "shortDescription": "Use an existing Quick Fix purchase",
+        "longDescription": "Preview a local repair plan, apply approved changes with a matching Caelo grant, verify the result and undo the last repair.",
+        "developerName": "Irth Labs",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "brandColor": "#081A48",
+        "logo": "./assets/icon.png",
+        "websiteURL": "https://caelo.sh",
+        "supportURL": "https://github.com/arthi-arumugam-git/caelo-quick-fix/issues",
+        "privacyPolicyURL": "https://www.irthlabs.com/privacy",
+        "termsOfServiceURL": "https://www.irthlabs.com/terms",
+        "defaultPrompt": [
+          "Show me the repair plan without making edits.",
+          "Check whether my approved repairs worked.",
+          "Help me undo the last Caelo repair without losing later edits."
+        ]
+      }
+    }
+  }
+}

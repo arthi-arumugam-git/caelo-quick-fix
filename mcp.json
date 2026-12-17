@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "caelo-quick-fix": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "caelo@0.1.7",
+        "--mcp"
+      ]
+    }
+  }
+}
