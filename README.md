@@ -17,7 +17,7 @@ Use the command for your client. This is direct distribution from Irth Labs. Ins
 
 ~~~sh
 codex plugin marketplace add arthi-arumugam-git/caelo-quick-fix
-codex plugin install caelo-quick-fix@caelo-quick-fix
+codex plugin add caelo-quick-fix@caelo-quick-fix
 ~~~
 
 Restart supported desktop clients to refresh local marketplaces. This is separate from public directory review.
